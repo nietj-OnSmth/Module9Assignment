@@ -1,0 +1,17 @@
+package labModule9;
+// The factory for Casual Garments
+public class CasualFactory implements GarmentFactory {
+    // This factory only creates casual outfits
+    @Override
+    public Top createTop() {
+        return new CasualTop();
+    }
+    @Override
+    public Pants createPants() {
+        return new CasualPants();
+    }
+    @Override
+    public Shoes createShoes() {
+        return new CasualShoes();
+    }
+}
